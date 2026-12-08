@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Itinerari del Puig Estela · punts d’interès</name>
+<Style id="trk"><LineStyle><color>ff766e0f</color><width>4</width></LineStyle></Style>
+<Style id="alta"><IconStyle><color>ff1823b4</color></IconStyle></Style>
+<Style id="mant"><IconStyle><color>ff0747b5</color></IconStyle></Style>
+<Style id="rec"><IconStyle><color>ff7a5a1f</color></IconStyle></Style>
+<Style id="prop"><IconStyle><color>ff327d2e</color></IconStyle></Style>
+<Style id="info"><IconStyle><color>ff606b5b</color></IconStyle></Style>
+<Placemark><name>P01 Collada de Camps</name><description>Patrimoni miner · km 0,04</description><styleUrl>#info</styleUrl><Point><coordinates>2.2593016,42.2686864</coordinates></Point></Placemark>
+<Placemark><name>P02 Ignimbrites</name><description>Geologia · km 0,45</description><styleUrl>#info</styleUrl><Point><coordinates>2.2595000,42.2700000</coordinates></Point></Placemark>
+<Placemark><name>P03 Mines del Faig</name><description>Patrimoni miner · km 1,05</description><styleUrl>#info</styleUrl><Point><coordinates>2.2558500,42.2733300</coordinates></Point></Placemark>
+<Placemark><name>P04 Cova de Coma d&#x27;Olla</name><description>Cavitat · km 3,12</description><styleUrl>#info</styleUrl><Point><coordinates>2.2419300,42.2801200</coordinates></Point></Placemark>
+<Placemark><name>P05 Puig de Coma d&#x27;Olla</name><description>Cim · km 3,87</description><styleUrl>#info</styleUrl><Point><coordinates>2.2423800,42.2817500</coordinates></Point></Placemark>
+<Placemark><name>P06 Carena de la Serra Cavallera</name><description>Carena · km 4,50</description><styleUrl>#info</styleUrl><Point><coordinates>2.2484620,42.2838140</coordinates></Point></Placemark>
+<Placemark><name>P07 Puig Estela</name><description>Cim · km 4,96</description><styleUrl>#info</styleUrl><Point><coordinates>2.2540100,42.2843000</coordinates></Point></Placemark>
+<Placemark><name>P08 Cingles de Maus</name><description>Geologia · km 6,90</description><styleUrl>#info</styleUrl><Point><coordinates>2.2633600,42.2789700</coordinates></Point></Placemark>
+</Document></kml>

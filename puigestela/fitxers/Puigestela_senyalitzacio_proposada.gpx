@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="Pol del Pozo">
+  <metadata>
+    <name>Itinerari del Puig Estela · senyalització proposada</name>
+    <desc>Plafó d'inici de ruta i banderoles als punts conflictius.</desc>
+  </metadata>
+  <wpt lat="42.2687" lon="2.25869">
+    <name>Plafó d'inici de ruta · Collada de Camps</name>
+    <desc>Plafó d'inici de ruta a la Collada de Camps, a la creu groga i el bailet on comença el camí. Sortida i arribada de la ruta circular.</desc>
+    <sym>Information</sym>
+    <type>Plafó</type>
+  </wpt>
+  <wpt lat="42.27512" lon="2.25612">
+    <name>Banderola · W04</name>
+    <desc>Senyal vertical (banderola): zona oberta on el camí no queda clar.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27572" lon="2.25397">
+    <name>Banderola · W05</name>
+    <desc>Senyal vertical (banderola): esplanada oberta: el camí es desdibuixa.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27608" lon="2.25414">
+    <name>Banderola · W06</name>
+    <desc>Senyal vertical (banderola): bifurcació: el camí ample no és el de l'itinerari.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27747" lon="2.25363">
+    <name>Banderola · W08</name>
+    <desc>Senyal vertical (banderola): entrada del camí entre dos arbustos.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.2791" lon="2.2479">
+    <name>Banderola · W10</name>
+    <desc>Senyal vertical (banderola): bifurcació sense indicació.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27973" lon="2.24708">
+    <name>Banderola · W12</name>
+    <desc>Senyal vertical (banderola): pujada forta on es perd el camí.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27947" lon="2.24594">
+    <name>Banderola · W14</name>
+    <desc>Senyal vertical (banderola): cruïlla: l'itinerari gira a la dreta i puja.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27954" lon="2.24398">
+    <name>Banderola · W15</name>
+    <desc>Senyal vertical (banderola): esplanada amb solcs d'erosió.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.2796" lon="2.24078">
+    <name>Banderola · W16</name>
+    <desc>Senyal vertical (banderola): pujada forta fins a la Coma d'Olla.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.28064" lon="2.23844">
+    <name>Cartell · Cova de Coma d'Olla</name>
+    <desc>Cartell a prop de la Cova de Coma d'Olla, visible de lluny, que indiqui l'accés a la cova i la continuació cap a la carena.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.2804" lon="2.26456">
+    <name>Banderola · W20</name>
+    <desc>Senyal vertical (banderola): baixada del Puig Estela sense camí.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27964" lon="2.26654">
+    <name>Banderola · W22</name>
+    <desc>Senyal vertical (banderola): revolt tancat de la ziga-zaga.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.2772" lon="2.25983">
+    <name>Banderola · W23</name>
+    <desc>Senyal vertical (banderola): el camí desapareix en una esplanada.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.2746" lon="2.25798">
+    <name>Banderola · W26</name>
+    <desc>Senyal vertical (banderola): esplanada: cal trobar l'entrada del camí.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27378" lon="2.25992">
+    <name>Banderola · W29</name>
+    <desc>Senyal vertical (banderola): arbre gran: el camí es divideix.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+  <wpt lat="42.27005" lon="2.25984">
+    <name>Banderola · W31</name>
+    <desc>Senyal vertical (banderola): tornada a prop de la pista de pujada.</desc>
+    <sym>Flag, Green</sym>
+    <type>Banderola proposada</type>
+  </wpt>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Itinerari del Puig Estela · senyalització proposada</name>
+<Style id="trk"><LineStyle><color>ff766e0f</color><width>4</width></LineStyle></Style>
+<Style id="alta"><IconStyle><color>ff1823b4</color></IconStyle></Style>
+<Style id="mant"><IconStyle><color>ff0747b5</color></IconStyle></Style>
+<Style id="rec"><IconStyle><color>ff7a5a1f</color></IconStyle></Style>
+<Style id="prop"><IconStyle><color>ff327d2e</color></IconStyle></Style>
+<Style id="info"><IconStyle><color>ff606b5b</color></IconStyle></Style>
+<Placemark><name>Plafó d&#x27;inici de ruta · Collada de Camps</name><description>Plafó d&#x27;inici de ruta a la Collada de Camps, a la creu groga i el bailet on comença el camí. Sortida i arribada de la ruta circular.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2586900,42.2687000</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W04</name><description>Senyal vertical (banderola): zona oberta on el camí no queda clar.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2561200,42.2751200</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W05</name><description>Senyal vertical (banderola): esplanada oberta: el camí es desdibuixa.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2539700,42.2757200</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W06</name><description>Senyal vertical (banderola): bifurcació: el camí ample no és el de l&#x27;itinerari.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2541400,42.2760800</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W08</name><description>Senyal vertical (banderola): entrada del camí entre dos arbustos.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2536300,42.2774700</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W10</name><description>Senyal vertical (banderola): bifurcació sense indicació.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2479000,42.2791000</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W12</name><description>Senyal vertical (banderola): pujada forta on es perd el camí.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2470800,42.2797300</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W14</name><description>Senyal vertical (banderola): cruïlla: l&#x27;itinerari gira a la dreta i puja.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2459400,42.2794700</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W15</name><description>Senyal vertical (banderola): esplanada amb solcs d&#x27;erosió.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2439800,42.2795400</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W16</name><description>Senyal vertical (banderola): pujada forta fins a la Coma d&#x27;Olla.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2407800,42.2796000</coordinates></Point></Placemark>
+<Placemark><name>Cartell · Cova de Coma d&#x27;Olla</name><description>Cartell a prop de la Cova de Coma d&#x27;Olla, visible de lluny, que indiqui l&#x27;accés a la cova i la continuació cap a la carena.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2384400,42.2806400</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W20</name><description>Senyal vertical (banderola): baixada del Puig Estela sense camí.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2645600,42.2804000</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W22</name><description>Senyal vertical (banderola): revolt tancat de la ziga-zaga.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2665400,42.2796400</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W23</name><description>Senyal vertical (banderola): el camí desapareix en una esplanada.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2598300,42.2772000</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W26</name><description>Senyal vertical (banderola): esplanada: cal trobar l&#x27;entrada del camí.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2579800,42.2746000</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W29</name><description>Senyal vertical (banderola): arbre gran: el camí es divideix.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2599200,42.2737800</coordinates></Point></Placemark>
+<Placemark><name>Banderola · W31</name><description>Senyal vertical (banderola): tornada a prop de la pista de pujada.</description><styleUrl>#prop</styleUrl><Point><coordinates>2.2598400,42.2700500</coordinates></Point></Placemark>
+</Document></kml>

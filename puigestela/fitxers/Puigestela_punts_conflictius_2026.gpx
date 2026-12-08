@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="Pol del Pozo">
+  <metadata>
+    <name>Itinerari del Puig Estela · punts conflictius i observacions 2026</name>
+    <desc>Waypoints de la revisió de camp del 08/12/2026.</desc>
+  </metadata>
+  <wpt lat="42.2687" lon="2.25869">
+    <ele>1252</ele>
+    <name>W01 Inici a la Collada de Camps</name>
+    <desc>Punt conflictiu · km 0,09
+L'itinerari surt de la Collada de Camps, on hi ha una creu groga i un bailet. No hi ha cap cartell que indiqui l'inici de l'itinerari ni cap on comença el camí.
+Proposta: Plafó d'inici de ruta en aquest punt, amb el mapa del recorregut i el sentit de la marxa. Línia groga a l'inici del camí.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.26893" lon="2.25727">
+    <ele>1260</ele>
+    <name>W02 Corriols que surten del camí principal</name>
+    <desc>Punt de dubte · km 0,22
+Del camí principal en surten petits corriols, sense cap marca, que poden fer dubtar sobre quin és el camí de l'itinerari.
+Proposta: Línies grogues de continuïtat al camí principal i creu groga als corriols que en surten.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.27002" lon="2.25966">
+    <ele>1290</ele>
+    <name>W03 Punt de dubte a la pujada</name>
+    <desc>Punt de dubte · km 0,46
+Si no es va pendent del camí, aquest punt pot fer dubtar. No hi ha cap marca.
+Proposta: Línia groga de continuïtat.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.27512" lon="2.25612">
+    <ele>1416</ele>
+    <name>W04 Zona oberta on el camí no queda clar</name>
+    <desc>Punt de dubte · km 1,36
+Espai obert on no queda clar per on continua l'itinerari. Seguint el camí no hi ha problema, però si s'aixeca el cap i s'observa l'entorn, es dubta entre diverses opcions.
+Proposta: Banderola i línies grogues.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.27572" lon="2.25397">
+    <ele>1462</ele>
+    <name>W05 Esplanada oberta: el camí es desdibuixa</name>
+    <desc>Punt conflictiu · km 1,73
+Esplanada molt oberta i amb moltes vistes. El camí es desdibuixa entre l'herba i s'obren molts camins possibles. Sense mapa no es pot saber per on continua l'itinerari.
+Proposta: Banderola a l'esplanada, línies grogues freqüents i marcar el traç del camí entre l'herba.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27608" lon="2.25414">
+    <ele>1467</ele>
+    <name>W06 Bifurcació: el camí ample no és el de l'itinerari</name>
+    <desc>Punt conflictiu · km 1,76
+Doble camí a pocs metres de l'esplanada. El camí més ample, que és el més evident, no és el de l'itinerari: torna enrere. L'itinerari segueix pel camí més dret i menys marcat, que s'obre com un pas estret. Entre l'esplanada i aquesta bifurcació és molt fàcil perdre's.
+Proposta: Banderola que indiqui la direcció de l'itinerari, línia groga a l'inici del camí bo i creu groga al camí ample.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27733" lon="2.25393">
+    <ele>1514</ele>
+    <name>W07 Pujada pel prat sense camí</name>
+    <desc>Punt conflictiu · km 1,96
+Des de l'esplanada fins aquí no hi ha camí visible: l'itinerari puja pel prat, pendent amunt. En canvi, el travessen corriols ben marcats que semblen el camí bo, i que és el que se seguiria sense GPS. Pujar pel prat fora de camí és just el que es vol evitar en un espai protegit.
+Proposta: Obrir i marcar el traç del camí pel prat, amb línies grogues freqüents, i posar creus grogues als corriols que el travessen.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27747" lon="2.25363">
+    <ele>1518</ele>
+    <name>W08 Entrada del camí entre dos arbustos</name>
+    <desc>Punt conflictiu · km 1,99
+Aquí comença el camí, entre dos arbustos, una mica més desgastat i definit. No es veu fins que s'hi és a sobre: sense GPS és molt difícil de trobar.
+Proposta: Banderola i línia groga ben visible a l'entrada del camí.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2789" lon="2.24816">
+    <ele>1610</ele>
+    <name>W09 Tram entre arbustos, ben definit</name>
+    <desc>Observació · km 2,48
+Fins aquí el camí està molt més marcat: passa entre arbustos, no té cruïlles i s'entén bé per on continua. La pujada és sostinguda i assequible per a qualsevol excursionista. Es camina entre la vegetació i les clarianes obren vistes. En aquest punt el camí es desdibuixa una mica entre l'herba, però torna a aparèixer entre els arbustos.
+Proposta: Línia groga de continuïtat on el camí es desdibuixa.</desc>
+    <sym>Information</sym>
+    <type>Observació</type>
+  </wpt>
+  <wpt lat="42.2791" lon="2.2479">
+    <ele>1610</ele>
+    <name>W10 Bifurcació sense indicació</name>
+    <desc>Punt conflictiu · km 2,52
+Bifurcació que fa dubtar entre esquerra i dreta. L'itinerari continua per la dreta, pel camí que sembla més obert.
+Proposta: Banderola que indiqui la direcció de l'itinerari i creu groga a l'esquerra.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2794" lon="2.24738">
+    <ele>1623</ele>
+    <name>W11 La fullaraca tapa el camí</name>
+    <desc>Punt de dubte · km 2,57
+Les fulles cobreixen el camí i costa seguir-lo. Cal guiar-se pels llocs més oberts.
+Proposta: Línies grogues de continuïtat.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.27973" lon="2.24708">
+    <ele>1648</ele>
+    <name>W12 Pujada forta on es perd el camí</name>
+    <desc>Punt conflictiu · km 2,63
+El camí porta fins aquí per una pujada de pendent pronunciat. Entre la fullaraca i el camí desdibuixat, en aquest punt no es veu per on continuar: només hi ha algun lloc una mica més trepitjat.
+Proposta: Banderola, línies grogues i marcar el traç del camí.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27966" lon="2.24676">
+    <ele>1661</ele>
+    <name>W13 El camí torna a aparèixer entre arbustos</name>
+    <desc>Punt de dubte · km 2,66
+El camí es torna a dibuixar entre arbustos, poc trepitjat. Pot fer dubtar persones amb poca experiència a la muntanya.
+Proposta: Línia groga de continuïtat.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.27947" lon="2.24594">
+    <ele>1680</ele>
+    <name>W14 Cruïlla: l'itinerari gira a la dreta i puja</name>
+    <desc>Punt conflictiu · km 2,72
+L'itinerari gira a la dreta i puja. Recte, cap avall per l'esquerra, també es pot passar entre arbustos, i és l'opció que es tendeix a seguir perquè fa baixada. Uns metres més amunt el camí es torna a veure entre arbustos.
+Proposta: Banderola a la cruïlla, creu groga a l'opció de baixada i marcar més el traç de la pujada.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27954" lon="2.24398">
+    <ele>1726</ele>
+    <name>W15 Esplanada amb solcs d'erosió</name>
+    <desc>Punt conflictiu · km 2,94
+En sortir d'entre els arbustos, on el camí està molt ben marcat, s'arriba a una esplanada on el camí desapareix. Hi ha molts solcs d'erosió i petits corriols que no porten enlloc, i la intuïció porta en una direcció diferent de la de l'itinerari. Les esplanades són els punts més delicats de tot el recorregut.
+Proposta: Banderola a l'entrada de l'esplanada, línies grogues freqüents i marcar el traç.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2796" lon="2.24078">
+    <ele>1826</ele>
+    <name>W16 Pujada forta fins a la Coma d'Olla</name>
+    <desc>Punt conflictiu · km 3,21
+Fins aquí, pujada de pendent molt fort, sense camí definit, entre solcs d'erosió. Contrasta amb els trams anteriors, de camins agradables entre el bosc. Arribats aquí, no hi ha cap indicació que confirmi que es va per bon camí ni cap on cal continuar: si cal anar cap al Puig de Coma d'Olla, cap a la cova o cap a la carena. Hi ha pedres dretes que poden semblar fites i no ho són.
+Proposta: Obrir el traç del camí amb eines i marcar-lo, amb línies grogues de reforç al llarg de la pujada i una banderola en aquest punt.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.28064" lon="2.23844">
+    <ele>1899</ele>
+    <name>W17 Zona de la Cova de Coma d'Olla</name>
+    <desc>Punt conflictiu · km 3,53
+Terreny obert, entre roques i vegetació, sense camí. La Cova de Coma d'Olla no es veu des del recorregut i no hi ha cap indicació que en marqui l'accés. Hi ha algunes pedres dretes que podrien ser fites. Més amunt, un camí trepitjat porta cap a la carena.
+Proposta: Cartell a prop de la cova, que es vegi de lluny, i traç marcat fins a la cova i de la cova cap a la carena.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2828" lon="2.24182">
+    <ele>1909</ele>
+    <name>W18 Bailet sense porta</name>
+    <desc>Punt conflictiu · km 3,91
+El camí porta fins a un bailet sense porta, per sota del qual cal passar per agafar el camí de la carena cap al Puig Estela. El camí de la carena està molt ben marcat i senyalitzat.
+Proposta: Posar una porta al bailet o habilitar-hi un pas.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2837" lon="2.24668">
+    <ele>1961</ele>
+    <name>W19 Primera marca groga</name>
+    <desc>Observació · km 4,35
+Primera marca groga del recorregut, gastada.
+Proposta: Repintar-la.</desc>
+    <sym>Information</sym>
+    <type>Observació</type>
+  </wpt>
+  <wpt lat="42.2804" lon="2.26456">
+    <ele>1748</ele>
+    <name>W20 Baixada del Puig Estela sense camí</name>
+    <desc>Punt conflictiu · km 5,99
+Des del cim del Puig Estela fins aquí, la baixada es fa pel mig del prat, sense camí visible ni marques. Els solcs del terreny semblen camins i desorienten. Baixada de pendent fort, exigent per als genolls.
+Proposta: Banderola al cim que indiqui la baixada, i obrir i marcar el traç del camí, amb línies grogues freqüents.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27986" lon="2.26714">
+    <ele>1682</ele>
+    <name>W21 Bailet amb porta</name>
+    <desc>Observació · km 6,26
+Zona una mica més trepitjada, amb alguna traça de camí i un bailet amb porta. No hi ha cap marca.
+Proposta: Línies grogues al bailet i de continuïtat.</desc>
+    <sym>Information</sym>
+    <type>Observació</type>
+  </wpt>
+  <wpt lat="42.27964" lon="2.26654">
+    <ele>1666</ele>
+    <name>W22 Revolt tancat de la ziga-zaga</name>
+    <desc>Punt conflictiu · km 6,31
+El camí fa un revolt molt tancat. La ziga-zaga es veu, però si es camina mirant endavant es passa de llarg i se segueix pel camí que continua recte, que s'endinsa en arbustos cada cop més tancats.
+Proposta: Banderola al revolt, línies grogues a la ziga-zaga i creu groga al camí que continua recte.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2772" lon="2.25983">
+    <ele>1523</ele>
+    <name>W23 El camí desapareix en una esplanada</name>
+    <desc>Punt conflictiu · km 7,28
+Des de la ziga-zaga fins aquí el camí està molt ben marcat entre la vegetació, de baixada suau i amb bones vistes. Aquí desapareix en una esplanada: seguint recte se surt del recorregut i no hi ha res que indiqui cap on continua.
+Proposta: Banderola i línies grogues fins a enllaçar amb el camí.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27626" lon="2.25913">
+    <ele>1497</ele>
+    <name>W24 Tram guiat per fites, sense camí</name>
+    <desc>Punt conflictiu · km 7,39
+No hi ha camí marcat. Hi ha diverses fites de pedra que coincideixen amb el recorregut i s'hi veuen restes de construccions de pedra seca.
+Proposta: Línies grogues freqüents i marcar el traç del camí.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27536" lon="2.25816">
+    <ele>1471</ele>
+    <name>W25 Baixada entre pedres sense camí</name>
+    <desc>Punt conflictiu · km 7,53
+Baixada pendent avall entre pedres i vegetació, sense camí visible ni marques.
+Proposta: Obrir i marcar el traç del camí, amb línies grogues.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.2746" lon="2.25798">
+    <ele>1447</ele>
+    <name>W26 Esplanada: cal trobar l'entrada del camí</name>
+    <desc>Punt conflictiu · km 7,62
+Esplanada molt oberta, amb passos i obertures per tot arreu. Cal trobar el punt exacte on el camí entra entre els arbustos.
+Proposta: Banderola amb fletxa a l'entrada del camí i línies grogues.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27431" lon="2.2579">
+    <ele>1430</ele>
+    <name>W27 Baixada de sorra negra</name>
+    <desc>Punt conflictiu · km 7,67
+Cal seguir recte. Tot seguit hi ha una baixada de pendent fort per terreny de sorra negra i pedres, solt i relliscós. Un bailet amb porta indica el pas. És el tram més delicat de la baixada.
+Proposta: Línia groga que indiqui que se segueix recte. Valorar millorar el pas de la baixada.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.27389" lon="2.25925">
+    <ele>1398</ele>
+    <name>W28 Forat al terreny</name>
+    <desc>Observació · km 7,80
+Forat obert al terreny, a tocar del camí.</desc>
+    <sym>Information</sym>
+    <type>Observació</type>
+  </wpt>
+  <wpt lat="42.27378" lon="2.25992">
+    <ele>1386</ele>
+    <name>W29 Arbre gran: el camí es divideix</name>
+    <desc>Punt de dubte · km 7,85
+Al costat d'un arbre gran el camí es divideix i no queda clar cap on cal anar. L'itinerari segueix per l'esquerra, pel camí més marcat.
+Proposta: Banderola o línia groga que indiqui l'esquerra.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.2718" lon="2.25985">
+    <ele>1319</ele>
+    <name>W30 Gir a l'esquerra i baixada</name>
+    <desc>Punt de dubte · km 8,17
+Sembla que s'hagi de seguir amunt, però l'itinerari gira a l'esquerra i baixa.
+Proposta: Línia groga de canvi de direcció.</desc>
+    <sym>Flag, Blue</sym>
+    <type>Punt de dubte</type>
+  </wpt>
+  <wpt lat="42.27005" lon="2.25984">
+    <ele>1292</ele>
+    <name>W31 Tornada a prop de la pista de pujada</name>
+    <desc>Punt conflictiu · km 8,38
+L'itinerari passa a tocar de la pista per on s'ha pujat. No es veu que el camí continua per aquí, i la pista, que ja es coneix i porta a la Collada, convida a tornar per on s'ha vingut.
+Proposta: Banderola que indiqui la continuïtat de l'itinerari i línies grogues.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+  <wpt lat="42.26942" lon="2.25993">
+    <ele>1272</ele>
+    <name>W32 Final pel prat fins a la Collada</name>
+    <desc>Punt conflictiu · km 8,47
+Des d'aquí fins a la Collada de Camps el camí es perd i es travessa el prat sense traça.
+Proposta: Marcar el traç del camí fins a la Collada, amb línies grogues.</desc>
+    <sym>Flag, Red</sym>
+    <type>Punt conflictiu</type>
+  </wpt>
+</gpx>

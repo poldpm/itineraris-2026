@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="Pol del Pozo">
+  <metadata>
+    <name>Itinerari del Puig Estela · punts d’interès</name>
+    <desc>Principals elements d'interès del recorregut.</desc>
+  </metadata>
+  <wpt lat="42.2686864" lon="2.2593016">
+    <name>P01 Collada de Camps</name>
+    <desc>Patrimoni miner · km 0,04</desc>
+    <sym>Scenic Area</sym>
+    <type>Patrimoni miner</type>
+  </wpt>
+  <wpt lat="42.27" lon="2.2595">
+    <name>P02 Ignimbrites</name>
+    <desc>Geologia · km 0,45</desc>
+    <sym>Scenic Area</sym>
+    <type>Geologia</type>
+  </wpt>
+  <wpt lat="42.27333" lon="2.25585">
+    <name>P03 Mines del Faig</name>
+    <desc>Patrimoni miner · km 1,05</desc>
+    <sym>Scenic Area</sym>
+    <type>Patrimoni miner</type>
+  </wpt>
+  <wpt lat="42.28012" lon="2.24193">
+    <name>P04 Cova de Coma d'Olla</name>
+    <desc>Cavitat · km 3,12</desc>
+    <sym>Scenic Area</sym>
+    <type>Cavitat</type>
+  </wpt>
+  <wpt lat="42.28175" lon="2.24238">
+    <name>P05 Puig de Coma d'Olla</name>
+    <desc>Cim · km 3,87</desc>
+    <sym>Scenic Area</sym>
+    <type>Cim</type>
+  </wpt>
+  <wpt lat="42.283814" lon="2.248462">
+    <name>P06 Carena de la Serra Cavallera</name>
+    <desc>Carena · km 4,50</desc>
+    <sym>Scenic Area</sym>
+    <type>Carena</type>
+  </wpt>
+  <wpt lat="42.2843" lon="2.25401">
+    <name>P07 Puig Estela</name>
+    <desc>Cim · km 4,96</desc>
+    <sym>Scenic Area</sym>
+    <type>Cim</type>
+  </wpt>
+  <wpt lat="42.27897" lon="2.26336">
+    <name>P08 Cingles de Maus</name>
+    <desc>Geologia · km 6,90</desc>
+    <sym>Scenic Area</sym>
+    <type>Geologia</type>
+  </wpt>
+</gpx>
